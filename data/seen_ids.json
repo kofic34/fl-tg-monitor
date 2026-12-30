@@ -1,3 +1,11 @@
 {
-  "seen_ids": []
+  "seen_ids": [],
+  "seen_msg_keys": [],
+  "last_chat_unread_total": 0,
+  "last_notif_unread": 0,
+  "inbox_initialized": true,
+  "banned_words": [],
+  "banned_users": [],
+  "paused": false,
+  "last_update_id": 0
 }
